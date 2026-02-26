@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+data/sample_images/
+test_leaf.jpg
+test_*.py
